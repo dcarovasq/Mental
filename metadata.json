@@ -1,0 +1,6 @@
+{
+  "name": "ScholarMind",
+  "description": "Plataforma avanzada de análisis académico que genera mapas mentales, fichas técnicas y marcos teóricos a partir de PDFs de investigación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

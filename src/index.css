@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Serif:ital@0;1&family=Literata:opsz,wght@7..72,400..900&display=swap');
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", "Literata", serif;
+
+  --color-primary-indigo: #412de7;
+  --color-primary-container: #5b4eff;
+  --color-on-primary-container: #efecff;
+  
+  --color-secondary-red: #b22448;
+  --color-secondary-container: #fd5e7d;
+  
+  --color-tertiary-mint: #00c9a7;
+  --color-quaternary-orange: #ff9f45;
+  
+  --color-bg-lavender: #f5f4ff;
+  --color-surface: #fcf8ff;
+  --color-surface-container: #f0ecfa;
+  --color-surface-border: rgba(18, 16, 31, 0.08);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-lavender text-[#1b1b25] antialiased;
+  }
+}
+
+.canvas-bg {
+  background-image: radial-gradient(circle, #e4e0ef 1px, transparent 1px);
+  background-size: 24px 24px;
+}
